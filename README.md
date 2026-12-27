@@ -24,6 +24,7 @@ A free game server for the **[Offline Darts](https://github.com/czdanika/offline
 | | |
 |---|---|
 | <img src="img/klubszerver.jpg" alt="Tournament bracket" width="420"> | <h3>Tournaments</h3>Single elimination, round robin or groups. Add the players, and the server makes the draw, shows the bracket and keeps the standings. |
+| <img src="img/kivetito-agrajz.jpg" alt="Tournament bracket on a projector" width="420"> | <h3>Projector view</h3>Show the bracket, groups, matches and awards on a TV or projector, with your club's own background picture. |
 | <img src="img/klubszerver-elo.jpg" alt="Live match" width="420"> | <h3>Live view</h3>Follow every running match from the dashboard: scores, throws and legs as they happen. |
 | <img src="img/klubszerver-meghivo.jpg" alt="Private game with a QR invite" width="420"> | <h3>Private games and invites</h3>Protect a game with a password, and invite your opponent with a QR code or a link. |
 | <img src="img/klubszerver-visszavago.jpg" alt="Rematch" width="420"> | <h3>Rematch</h3>One tap after the match and the next one starts, with the other player throwing first. |
