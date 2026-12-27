@@ -6,10 +6,10 @@
 
 [![Latest release](https://img.shields.io/github/v/release/czdanika/offlinedarts-server-releases?label=latest&color=2f81f7)](https://github.com/czdanika/offlinedarts-server-releases/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Mac%20%7C%20Linux%20%7C%20Raspberry%20Pi-22c55e)](https://github.com/czdanika/offlinedarts-server-releases/releases/latest)
-[![Languages](https://img.shields.io/badge/languages-English%20%7C%20Magyar%20%7C%20Deutsch-f59e0b)](#)
+[![Languages](https://img.shields.io/badge/languages-English%20%7C%20Magyar%20%7C%20Deutsch%20%7C%20Nederlands%20%7C%20Fran%C3%A7ais%20%7C%20Polski%20%7C%20%C4%8Ce%C5%A1tina-f59e0b)](#)
 [![Discord](https://img.shields.io/badge/Discord-help%20and%20news-5865F2)](https://offlinedarts.hu/discord)
 
-**[Download](https://github.com/czdanika/offlinedarts-server-releases/releases/latest)** · **[Setup guide](#setup-guide)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)** · **[Website](https://offlinedarts.hu/en/)** · **[Discord](https://offlinedarts.hu/discord)**
+**[Download](https://github.com/czdanika/offlinedarts-server-releases/releases/latest)** · **[Setup guide](#setup-guide)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)** · **[Nederlands](README.nl.md)** · **[Français](README.fr.md)** · **[Polski](README.pl.md)** · **[Čeština](README.cs.md)** · **[Website](https://offlinedarts.hu/en/)** · **[Discord](https://offlinedarts.hu/discord)**
 
 <img src="img/klubszerver-attekintes.jpg" alt="Club server overview" width="900">
 
@@ -33,7 +33,7 @@ A free game server for the **[Offline Darts](https://github.com/czdanika/offline
 
 <img src="img/klubszerver-mobil.jpg" alt="The dashboard on a phone" width="220">
 
-**The dashboard also works on your phone**, in English, German and Hungarian. The connection between the boards and the server is encrypted.
+**The dashboard also works on your phone**, in English, German, Dutch, French, Polish, Czech and Hungarian. The connection between the boards and the server is encrypted.
 
 ## Download
 
