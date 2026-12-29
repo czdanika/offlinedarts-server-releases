@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](README.md) · [Magyar](README.md#magyar) · [Deutsch](README.md#deutsch) · [Nederlands](README.nl.md) · [Français](README.fr.md) · [Polski](README.pl.md) · **Čeština**
+[English](README.md) · [Magyar](README.md#magyar) · [Deutsch](README.md#deutsch) · [Nederlands](README.nl.md) · [Français](README.fr.md) · [Polski](README.pl.md) · **Čeština** · [Español](README.es.md)
 
 # Offline Darts – klubový server
 
@@ -8,7 +8,7 @@
 
 [![Nejnovější vydání](https://img.shields.io/github/v/release/czdanika/offlinedarts-server-releases?label=latest&color=2f81f7)](https://github.com/czdanika/offlinedarts-server-releases/releases/latest)
 [![Platformy](https://img.shields.io/badge/platforms-Windows%20%7C%20Mac%20%7C%20Linux%20%7C%20Raspberry%20Pi-22c55e)](https://github.com/czdanika/offlinedarts-server-releases/releases/latest)
-[![Jazyky](https://img.shields.io/badge/languages-English%20%7C%20Magyar%20%7C%20Deutsch%20%7C%20Nederlands%20%7C%20Fran%C3%A7ais%20%7C%20Polski%20%7C%20%C4%8Ce%C5%A1tina-f59e0b)](#)
+[![Jazyky](https://img.shields.io/badge/languages-English%20%7C%20Magyar%20%7C%20Deutsch%20%7C%20Nederlands%20%7C%20Fran%C3%A7ais%20%7C%20Polski%20%7C%20%C4%8Ce%C5%A1tina%20%7C%20Espa%C3%B1ol-f59e0b)](#)
 [![Discord](https://img.shields.io/badge/Discord-help%20and%20news-5865F2)](https://offlinedarts.hu/discord)
 
 **[Ke stažení](https://github.com/czdanika/offlinedarts-server-releases/releases/latest)** · **[Průvodce nastavením](#průvodce-nastavením)** · **[Web](https://offlinedarts.hu/cs/)** · **[Discord](https://offlinedarts.hu/discord)**
